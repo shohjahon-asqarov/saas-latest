@@ -1,0 +1,8 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="grid" opacity="0.5">
+    <path id="Vector" d="M40 1H0V0H40V1Z" fill="#E5E7EB"/>
+    <path id="Vector_2" d="M40 40H0V39H40V40Z" fill="#E5E7EB"/>
+    <path id="Vector_3" d="M1 40V0H0V40H1Z" fill="#E5E7EB"/>
+    <path id="Vector_4" d="M40 40V0H39V40H40Z" fill="#E5E7EB"/>
+  </g>
+</svg>
